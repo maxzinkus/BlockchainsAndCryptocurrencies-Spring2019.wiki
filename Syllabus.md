@@ -84,11 +84,3 @@ Reading:
 
 5/3: Presentations
 * **FINAL PROJECT REPORTS DUE 11:59pm**
-
-
-Assignments:
-
-Minimum Viable Blockchain (given first day, 2-3 weeks)
-Written questions on crypto, Bitcoin whitepaper
-
-
