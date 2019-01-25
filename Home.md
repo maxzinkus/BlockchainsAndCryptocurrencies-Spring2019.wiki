@@ -15,6 +15,7 @@ TA: Max Zinkus
 Email: zinkus AT cs jhu edu
 
 Discussion Board: [Piazza](https://piazza.com/class/jrcardqygz1ub)
+
 All course announcements will be made via Piazza, includin cancellation and assignment date changes.
 
 ## Texts
