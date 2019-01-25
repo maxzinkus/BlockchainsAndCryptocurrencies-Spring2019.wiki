@@ -32,7 +32,7 @@ Dates are subject to change. Reading is assigned on the day specified, and will 
 * **Assignment 2 is out**
 
 2/25: Ethereum & Smart Contracts II (Matt) 
-Reading: Lightning Network
+* Reading: Lightning Network
 
 2/27: Scaling cryptocurrencies (payment channels, state channels)
 * Reading: 
@@ -45,7 +45,7 @@ Reading: Lightning Network
 * Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
 * Reading: [Casper the Friendly Finality Gadget](https://github.com/ethereum/research/blob/master/papers/casper-basics/casper_basics.pdf)
 
-3/11: Proof of stake
+3/11: Proof of stake (AJ)
 * Reading
 
 3/13: **MIDTERM EXAM (in class)**
@@ -53,7 +53,7 @@ Reading: Lightning Network
 **3/18 & 3/20: No class, spring break**
 
 3/25: Analysis of blockchains (AJ)
-Reading: 
+* Reading: 
 
 3/27: Guest lecture 
 * Reading: TBD
@@ -65,7 +65,7 @@ Reading:
 4/3: Anonymity & Privacy II (Matt)
 * Reading:
 
-4/8: Altcoins and Forks
+4/8: Altcoins and Forks (Max)
 * Reading: 
 
 4/10: Blockchains applications (AJ)
@@ -74,7 +74,7 @@ Reading:
 4/15: Blockchain applications (AJ)
 * Reading:
 
-4/17: Blockchain disasters
+4/17: Blockchain disasters (Matt)
 
 4/22: Presentations
 
