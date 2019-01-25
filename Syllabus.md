@@ -22,7 +22,7 @@ Dates are subject to change. Reading is assigned on the day specified, and will 
 
 2/13: Mining and consensus attacks
 * Reading: [Ethereum Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf)
-**Assignment 1 is due Friday 2/15 at 11:59pm**
+* **Assignment 1 is due Friday 2/15 at 11:59pm**
 
 2/18: Ethereum
 * Reading: [Casper the Friendly Finality Gadget](https://github.com/ethereum/research/blob/master/papers/casper-basics/casper_basics.pdf)
@@ -32,18 +32,22 @@ Dates are subject to change. Reading is assigned on the day specified, and will 
 * **Assignment 2 is out**
 
 2/25: Ethereum & Smart Contracts II
-Reading:
+Reading: Lightning Network
 
+2/27: Scaling cryptocurrencies (payment channels, state channels)
+* Reading: 
+* **Project groups & Topics due today 11:59pm (one page proposal)**
 
-2/27:
-Project groups & Topics due today 11:59pm
-(One page proposal)
+3/4: Scaling cryptocurrencies (sharding, alternative blockchains)
+* Reading:
 
-3/4:
-3/6: 
+3/6: Analysis of blockchains
+* Reading: 
 
-3/11: 
-3/13: MIDTERM EXAM (in class)
+3/11: Beyond proof-of-work
+* Reading
+
+3/13: **MIDTERM EXAM (in class)**
 
 3/18: SPRING BREAK
 3/20: SPRING BREAK
