@@ -25,7 +25,7 @@ Dates are subject to change. Reading is assigned on the day specified, and will 
 * **Assignment 1 is due Friday 2/15 at 11:59pm**
 
 2/18: Ethereum
-* Reading: [Casper the Friendly Finality Gadget](https://github.com/ethereum/research/blob/master/papers/casper-basics/casper_basics.pdf)
+* Reading:
 
 2/20: Ethereum & Smart Contracts
 * Reading:
@@ -41,29 +41,38 @@ Reading: Lightning Network
 3/4: Scaling cryptocurrencies (sharding, alternative blockchains)
 * Reading:
 
-3/6: Analysis of blockchains
-* Reading: 
+3/6: Beyond proof-of-work
+* Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
+* Reading: [Casper the Friendly Finality Gadget](https://github.com/ethereum/research/blob/master/papers/casper-basics/casper_basics.pdf)
 
-3/11: Beyond proof-of-work
+3/11: Proof of stake
 * Reading
 
 3/13: **MIDTERM EXAM (in class)**
 
 **3/18 - 3/20: No class, spring break**
 
-3/25:
-3/27:
-Project midterm progress report due 3/29, 11:59pm
-Should be a 2-3 page document describing (1) topic, (2) open questions, (3) progress to date
+3/25: Analysis of blockchains
+Reading: 
 
-4/1:
-4/3:
+3/27: Guest lecture 
+* **Project midterm progress report due 3/29, 11:59pm**
 
-4/8:
-4/10:
+4/1: Anonymity & Privacy
+* Reading:
 
-4/15: 
-4/17: 
+4/3: Anonymity & Privacy II
+* Reading:
+
+4/8: Blockchain applications
+* Reading: 
+
+4/10: Blockchains applications
+* Reading:
+
+4/15: Token economics (guest lecture)
+
+4/17: Blockchain disasters
 
 4/22: Presentations
 4/24: Presentations
