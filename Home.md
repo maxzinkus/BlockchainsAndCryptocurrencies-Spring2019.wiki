@@ -20,3 +20,7 @@ All course announcements will be made via Piazza, includin cancellation and assi
 ## Texts
 
 Some portions of the course will use Bitcoin and Cryptocurrency Technologies by Narayanan, Bonneau, Felten, Miller, Goldfeder (NBFMG). Additional reading material will include recent research papers (links will be provided). Some of the teaching material is borrowed from the Coursera course on Bitcoin and Cryptocurrency Technologies.
+
+## Course Syllabus and Assignments
+
+See the course [syllabus] page.
