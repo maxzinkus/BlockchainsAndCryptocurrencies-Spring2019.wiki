@@ -1,0 +1,20 @@
+CS 601.641/441: Blockchains and Cryptocurrencies (Spring 2019)
+
+Overview: This course will cover blockchains and their applications to cryptocurrencies and beyond. Topics include distributed consensus and blockchains, Bitcoin and altcoins, smart contracts and recent applications. Relevant crypto background will be covered.
+
+Administrative:
+Instructors: Abhishek Jain, Matthew Green
+Time: 1:30 pm - 2:45 pm, Monday and Wednesday
+Location: Levering Arellano theater
+
+Instructor Office Hours: Tue 2-3pm (Malone 315/307)
+TA Office Hours: Tuesday 1-2:30pm (Malone 307)
+Grading: Assignments and Quiz (50%), Project (50%)
+
+TA: Max Zinkus
+Email: zinkus AT cs jhu edu
+
+Discussion Board: [Piazza](https://piazza.com/class/jrcardqygz1ub)
+All course announcements will be made via Piazza, includin cancellation and assignment date changes.
+
+Some portions of the course will use Bitcoin and Cryptocurrency Technologies by Narayanan, Bonneau, Felten, Miller, Goldfeder (NBFMG). Additional reading material will include recent research papers (links will be provided). Some of the teaching material is borrowed from the Coursera course on Bitcoin and Cryptocurrency Technologies.
