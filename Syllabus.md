@@ -1,7 +1,11 @@
 # Course Syllabus (2019)
 
 1/28/19: Introduction 
+* Reading: NBFMG Chapter 0
+
 1/30/19: Crypto background 
+* Reading: NBFMG Chapter 1
+* [Mihir's Notes](https://cseweb.ucsd.edu/~mihir/cse207/w-hash.pdf)
 
 2/4/19: Consensus protocols: centralized e-cash, byzantine agreement, Bitcoin
 2/6/19: 
