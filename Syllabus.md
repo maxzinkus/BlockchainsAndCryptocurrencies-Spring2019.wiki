@@ -49,8 +49,7 @@ Reading: Lightning Network
 
 3/13: **MIDTERM EXAM (in class)**
 
-3/18: SPRING BREAK
-3/20: SPRING BREAK
+**3/18 - 3/20: No class, spring break**
 
 3/25:
 3/27:
