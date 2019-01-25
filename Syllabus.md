@@ -34,11 +34,11 @@ Dates are subject to change. Reading is assigned on the day specified, and will 
 2/25: Ethereum & Smart Contracts II (Matt) 
 * Reading: Lightning Network
 
-2/27: Scaling cryptocurrencies (payment channels, state channels)
+2/27: Scaling cryptocurrencies (payment channels, state channels) (AJ)
 * Reading: 
 * **Project groups & Topics due today 11:59pm (one page proposal)**
 
-3/4: Scaling cryptocurrencies (sharding, alternative blockchains)
+3/4: Scaling cryptocurrencies (sharding, alternative blockchains) (Matt)
 * Reading:
 
 3/6: Beyond proof-of-work (AJ)
