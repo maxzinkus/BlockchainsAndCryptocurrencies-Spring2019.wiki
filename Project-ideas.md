@@ -1,0 +1,1 @@
+* Alternative proofs of work
