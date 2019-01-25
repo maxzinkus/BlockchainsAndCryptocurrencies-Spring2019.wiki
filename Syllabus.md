@@ -50,12 +50,13 @@ Reading: Lightning Network
 
 3/13: **MIDTERM EXAM (in class)**
 
-**3/18 - 3/20: No class, spring break**
+**3/18 & 3/20: No class, spring break**
 
 3/25: Analysis of blockchains
 Reading: 
 
 3/27: Guest lecture 
+* Reading: TBD
 * **Project midterm progress report due 3/29, 11:59pm**
 
 4/1: Anonymity & Privacy
@@ -64,13 +65,14 @@ Reading:
 4/3: Anonymity & Privacy II
 * Reading:
 
-4/8: Blockchain applications
+4/8: Altcoins and Forks
 * Reading: 
 
 4/10: Blockchains applications
 * Reading:
 
-4/15: Token economics (guest lecture)
+4/15: Blockchain applications 
+* Reading:
 
 4/17: Blockchain disasters
 
@@ -80,7 +82,7 @@ Reading:
 5/1: Presentations
 
 5/3: Presentations
-FINAL PROJECTS REPORT DUE 11:59pm
+* **FINAL PROJECT REPORTS DUE 11:59pm**
 
 
 Assignments:
