@@ -10,21 +10,31 @@ Dates are subject to change. Reading is assigned on the day specified, and will 
 * Reading: [Mihir's Notes](https://cseweb.ucsd.edu/~mihir/cse207/w-hash.pdf)
 * **Assignment 1 is out**
 
-2/4/19: Consensus protocols: centralized e-cash, byzantine agreement, Bitcoin
+2/4/19: Consensus protocols, Towards Bitcoin
 * Reading: [Nakamoto whitepaper](https://bitcoin.org/bitcoin.pdf)
 * Reading: [Hashcash](http://www.hashcash.org/papers/hashcash.pdf) 
 
-2/6/19: 
+2/6/19: Bitcoin
+* Reading: 
 
-2/11/19:
+2/11/19: Bitcoin transaction format and key management
+* Reading: [Eyal, Sirer: Selfish Mining paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
 
-2/13:
-* **Assignment 1 is due Friday 2/15 at 11:59pm**
+2/13: Mining and consensus attacks
+* Reading: [Ethereum Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf)
+**Assignment 1 is due Friday 2/15 at 11:59pm**
 
 2/18: Ethereum
-2/20:
+* Reading: [Casper the Friendly Finality Gadget](https://github.com/ethereum/research/blob/master/papers/casper-basics/casper_basics.pdf)
 
-2/25:
+2/20: Ethereum & Smart Contracts
+* Reading:
+* **Assignment 2 is out**
+
+2/25: Ethereum & Smart Contracts II
+Reading:
+
+
 2/27:
 Project groups & Topics due today 11:59pm
 (One page proposal)
