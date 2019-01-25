@@ -1,6 +1,4 @@
-# Course Syllabus (2019)
-
-Dates are subject to change. Reading is assigned on the day specified, and will be discussed in the following class. All assignments are submitted via Gradescope.
+Dates and topics are subject to change. Reading is assigned on the day specified, and will be discussed in the following class. All assignments are submitted via Gradescope.
 
 1/28/19: Introduction (Matt)
 * Reading: NBFMG Chapter 0
