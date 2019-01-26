@@ -7,7 +7,6 @@ TODO
 
 Programming Portion
 -------------------
-
 **Specification**
 
 For this program you will write a simulation of a "Minimum Viable Blockchain" (MVB), a simplified version of the
@@ -95,6 +94,11 @@ Additionally, each node must periodically check for and react to the broadcast o
 3. Validate the transaction in the block
 3. If all three checks pass, append this block to the node's instance of the blockchain, and continue work
 
+**Proof-of-Work**
+
+In order to be a valid block, the `pow` value must be less than or equal to
+the hexidecimal value `0x00000FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF`.
+
 **Forking**
 
 In the operation of your nodes, forks may occur in your blockchain:
@@ -166,12 +170,11 @@ Running your program should require no external dependencies or packages, but in
 * https://docs.python.org/3/library/hashlib.html
 * https://pynacl.readthedocs.io/en/stable/
 
-This project was adapted from one developed by Professor [Zachary Peterson](https://znjp.com).
+This project was adapted from one developed by Professor [Zachary Peterson](znjp.com).
 
 **Submission**
 
 Provide all code, `requirements.txt`, and instructions for running your driver program.
-
 
 # Assignment 2
 out 2/20, due 3/6
