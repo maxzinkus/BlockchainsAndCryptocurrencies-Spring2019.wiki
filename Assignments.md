@@ -97,7 +97,7 @@ Additionally, each node must periodically check for and react to the broadcast o
 **Proof-of-Work**
 
 In order to be a valid block, the `pow` value must be less than or equal to
-the hexidecimal value `0x00000FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF`.
+the hexidecimal value `0x07FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF`. If you find your code is terminating too quickly (less than 10 seconds), decrease this value.
 
 **Forking**
 
