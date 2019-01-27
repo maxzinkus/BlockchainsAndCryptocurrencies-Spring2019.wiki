@@ -18,7 +18,7 @@ TA: Max Zinkus
 
 Discussion Board: [Piazza](https://piazza.com/class/jrcardqygz1ub)
 
-All course announcements will be made via Piazza, includin cancellation and assignment date changes.
+All course announcements will be made via Piazza, including class cancellations and assignment date changes.
 
 ## Texts
 
