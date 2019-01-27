@@ -9,17 +9,19 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * **Assignment 1 is out**
 
 2/4/19: Consensus protocols, Towards Bitcoin (Matt)
-* Reading: [Nakamoto whitepaper](https://bitcoin.org/bitcoin.pdf)
-* Reading: [Hashcash](http://www.hashcash.org/papers/hashcash.pdf) 
+* Reading: [Back: Hashcash](http://www.hashcash.org/papers/hashcash.pdf) 
+* Reading: [Nakamoto: Bitcoin whitepaper](https://bitcoin.org/bitcoin.pdf)
 
 2/6/19: Bitcoin (AJ)
 * Reading: 
 
 2/11/19: Bitcoin transaction format and key management (Max)
 * Reading: [Eyal, Sirer: Selfish Mining paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
+* Reading: [Hanke: ASICBoost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
 
 2/13: Mining and consensus attacks (AJ)
 * Reading: [Ethereum Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf)
+* Reading: [Introduction to Smart Contracts](https://solidity.readthedocs.io/en/v0.5.3/introduction-to-smart-contracts.html)
 * **Assignment 1 is due Friday 2/15 at 11:59pm**
 
 2/18: Ethereum (Matt)
