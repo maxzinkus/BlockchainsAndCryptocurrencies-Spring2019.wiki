@@ -54,14 +54,16 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: 
 
 3/27: Guest lecture 
-* Reading: TBD
+* Reading: [A Fistful of Bitcoins](https://cseweb.ucsd.edu/~smeiklejohn/files/imc13.pdf)
 * **Project midterm progress report due 3/29, 11:59pm**
 
 4/1: Anonymity & Privacy (Matt)
-* Reading:
+* Reading: [Zerocoin paper](http://zerocoin.org/media/pdf/ZerocoinOakland.pdf)
+* Reading: [Maxwell: CoinJoin](https://bitcointalk.org/index.php?topic=279249.0)
 
 4/3: Anonymity & Privacy II (Matt)
-* Reading:
+* Reading: [MimbleWimble](https://scalingbitcoin.org/papers/mimblewimble.txt)
+* Reading: [Noether: RingCT](https://eprint.iacr.org/2015/1098.pdf)
 
 4/8: Altcoins and Forks (Max)
 * Reading: 
