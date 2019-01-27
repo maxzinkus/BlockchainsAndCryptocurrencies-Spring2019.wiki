@@ -9,7 +9,7 @@ Time: 1:30 pm - 2:45 pm, Monday and Wednesday
 
 Location: Levering Arellano theater
 
-* Instructor Office Hours: Tue 2-3pm (Malone 315/307)
+* Instructor Office Hours: Tue 2-3pm (Malone 315/313)
 * TA Office Hours: Tuesday 1-2:30pm (Malone 307)
 * Grading: Assignments and Quiz (50%), Project (50%)
 
