@@ -26,6 +26,6 @@ Some portions of the course will use Bitcoin and Cryptocurrency Technologies by 
 
 ## Course Syllabus and Assignments
 
-* Course [[syllabus]] page 
+* Course [[Course-Syllabus-2019|syllabus]] page 
 * [[Assignments]]
 * A list of [[project ideas]]
