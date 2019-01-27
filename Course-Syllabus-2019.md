@@ -32,7 +32,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * **Assignment 2 is out**
 
 2/25: Ethereum & Smart Contracts II (Matt) 
-* Reading: Lightning Network
+* Reading: [Poon, Dryja: Lightning Network](https://lightning.network/lightning-network-paper.pdf)
+* Reading: [Poon, Buterin: Plasma](https://plasma.io/plasma.pdf)
 
 2/27: Scaling cryptocurrencies (payment channels, state channels) (AJ)
 * Reading: 
