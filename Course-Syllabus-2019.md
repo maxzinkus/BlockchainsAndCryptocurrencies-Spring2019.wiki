@@ -66,7 +66,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Maxwell: CoinJoin](https://bitcointalk.org/index.php?topic=279249.0)
 
 4/3: Anonymity & Privacy II (Matt)
-* Reading: [MimbleWimble](https://scalingbitcoin.org/papers/mimblewimble.txt)
+* Reading: [Jedusor: MimbleWimble](https://scalingbitcoin.org/papers/mimblewimble.txt)
 * Reading: [Noether: RingCT](https://eprint.iacr.org/2015/1098.pdf)
 
 4/8: Altcoins and Forks (Max)
