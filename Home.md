@@ -11,7 +11,7 @@ Location: Levering Arellano theater
 
 * Instructor Office Hours: Tue 2-3pm (Malone 315/313)
 * TA Office Hours: Tuesday 1-2:30pm (Malone 307)
-* Grading: Assignments and Quiz (50%), Project (50%)
+* Grading: Assignments and Exams (50%), Project (50%)
 
 TA: Max Zinkus
 * Email: zinkus AT cs jhu edu
