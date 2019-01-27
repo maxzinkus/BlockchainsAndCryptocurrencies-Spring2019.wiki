@@ -3,9 +3,11 @@
 Overview: This course will cover blockchains and their applications to cryptocurrencies and beyond. Topics include distributed consensus and blockchains, Bitcoin and altcoins, smart contracts and recent applications. Relevant crypto background will be covered.
 
 ## Administrative:
-* Instructors: Abhishek Jain, Matthew Green
-* Time: 1:30 pm - 2:45 pm, Monday and Wednesday
-* Location: Levering Arellano theater
+Instructors: Abhishek Jain, Matthew Green
+
+Time: 1:30 pm - 2:45 pm, Monday and Wednesday
+
+Location: Levering Arellano theater
 
 * Instructor Office Hours: Tue 2-3pm (Malone 315/307)
 * TA Office Hours: Tuesday 1-2:30pm (Malone 307)
