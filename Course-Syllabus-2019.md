@@ -36,7 +36,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Poon, Buterin: Plasma](https://plasma.io/plasma.pdf)
 
 2/27: Scaling cryptocurrencies (payment channels, state channels) (AJ)
-* Reading: 
+* Reading: [Ethereum Sharding FAQ](https://github.com/ethereum/wiki/wiki/Sharding-FAQs)
+* Reading: [Snowflake to Avalanche](https://ipfs.io/ipfs/QmUy4jh5mGNZvLkjies1RWM4YuvJh5o2FYopNPVYwrRVGV)
 * **Project groups & Topics due today 11:59pm (one page proposal)**
 
 3/4: Scaling cryptocurrencies (sharding, alternative blockchains) (Matt)
