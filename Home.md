@@ -22,7 +22,7 @@ All course announcements will be made via Piazza, including class cancellations 
 
 ## Texts
 
-Some portions of the course will use [Bitcoin and Cryptocurrency Technologies](http://bitcoinbook.cs.princeton.edu/) by Narayanan, Bonneau, Felten, Miller, Goldfeder (NBFMG). Additional reading material will include recent research papers (links will be provided). Some of the teaching material is borrowed from the Coursera course on Bitcoin and Cryptocurrency Technologies.
+Some portions of the course will use [Bitcoin and Cryptocurrency Technologies](https://d28rh4a8wq0iu5.cloudfront.net/bitcointech/readings/princeton_bitcoin_book.pdf) by Narayanan, Bonneau, Felten, Miller, Goldfeder (NBFMG). Additional reading material will include recent research papers (links will be provided). Some of the teaching material is borrowed from the Coursera course on Bitcoin and Cryptocurrency Technologies.
 
 ## Course Syllabus and Assignments
 
