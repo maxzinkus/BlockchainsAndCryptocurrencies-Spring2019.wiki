@@ -2,6 +2,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 1/28/19: Introduction (Matt)
 * Reading: NBFMG Chapter 0
+* Lecture slides: [PDF](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Lecture0.pdf)
 
 1/30/19: Crypto background (AJ)
 * Reading: NBFMG Chapter 1
