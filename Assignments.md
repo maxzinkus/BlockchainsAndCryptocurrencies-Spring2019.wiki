@@ -1,5 +1,7 @@
 # Assignment 1
 
+due 15 February
+
 Written Portion
 ---------------
 
