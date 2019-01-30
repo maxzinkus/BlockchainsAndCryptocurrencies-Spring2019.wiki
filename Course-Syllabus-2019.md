@@ -7,6 +7,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 1/30/19: Crypto background (AJ)
 * Reading: NBFMG Chapter 1
 * Reading: [Mihir's Notes](https://cseweb.ucsd.edu/~mihir/cse207/w-hash.pdf)
+* [Lecture slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Lecture1.pdf)
 * **Assignment 1 is out**
 
 2/4/19: Consensus protocols, Towards Bitcoin (Matt)
