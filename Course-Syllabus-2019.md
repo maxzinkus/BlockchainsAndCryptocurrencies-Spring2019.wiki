@@ -49,7 +49,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
 * Reading: [Casper the Friendly Finality Gadget](https://github.com/ethereum/research/blob/master/papers/casper-basics/casper_basics.pdf)
 
-3/11: Proof of stake (Matt)
+3/11: Proof of stake (AJ)
 
 * Reading
 
