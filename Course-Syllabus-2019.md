@@ -14,7 +14,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Back: Hashcash](http://www.hashcash.org/papers/hashcash.pdf) 
 * Reading: [Nakamoto: Bitcoin whitepaper](https://bitcoin.org/bitcoin.pdf)
 
-2/6/19: Bitcoin (AJ)
+2/6/19: Bitcoin (Matt)
 * Reading: 
 
 2/11/19: Bitcoin transaction format and key management (Max)
@@ -49,7 +49,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
 * Reading: [Casper the Friendly Finality Gadget](https://github.com/ethereum/research/blob/master/papers/casper-basics/casper_basics.pdf)
 
-3/11: Proof of stake (AJ)
+3/11: Proof of stake (Matt)
+
 * Reading
 
 3/13: **MIDTERM EXAM (in class)**
