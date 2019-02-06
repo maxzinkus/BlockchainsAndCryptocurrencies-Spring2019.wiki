@@ -15,7 +15,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Nakamoto: Bitcoin whitepaper](https://bitcoin.org/bitcoin.pdf)
 
 2/6/19: Bitcoin (Matt)
-* Reading: 
+* Reading: [Lamport: The Part Time Parliament](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
 
 2/11/19: Bitcoin transaction format and key management (Max)
 * Reading: [Eyal, Sirer: Selfish Mining paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
