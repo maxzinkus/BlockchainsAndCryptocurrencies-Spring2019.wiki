@@ -17,6 +17,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 2/6/19: Bitcoin (Matt)
 * Reading: [Lamport: The Part Time Parliament](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
 * Reading (reference): [Bitcoin Blockchain Developer Guide](https://bitcoin.org/en/developer-guide#block-chain)
+* [Lecture slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Lecture3.pdf)
 
 2/11/19: Bitcoin transaction format and key management (Max)
 * Reading: [Eyal, Sirer: Selfish Mining paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
