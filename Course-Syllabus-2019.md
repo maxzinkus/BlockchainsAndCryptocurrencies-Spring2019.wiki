@@ -13,6 +13,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 2/4/19: Consensus protocols, Towards Bitcoin (Matt)
 * Reading: [Back: Hashcash](http://www.hashcash.org/papers/hashcash.pdf) 
 * Reading: [Nakamoto: Bitcoin whitepaper](https://bitcoin.org/bitcoin.pdf)
+* [Lecture slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Lecture2.pdf)
 
 2/6/19: Bitcoin (Matt)
 * Reading: [Lamport: The Part Time Parliament](https://lamport.azurewebsites.net/pubs/lamport-paxos.pdf)
