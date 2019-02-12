@@ -51,6 +51,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 3/6: Beyond proof-of-work (AJ)
 * Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
 * Reading: [Casper the Friendly Finality Gadget](https://github.com/ethereum/research/blob/master/papers/casper-basics/casper_basics.pdf)
+* **Assignment 2 is due**
 
 3/11: Proof of stake (AJ)
 
@@ -70,10 +71,13 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 4/1: Anonymity & Privacy (Matt)
 * Reading: [Zerocoin paper](http://zerocoin.org/media/pdf/ZerocoinOakland.pdf)
 * Reading: [Maxwell: CoinJoin](https://bitcointalk.org/index.php?topic=279249.0)
+* **Assignment 3 is out**
 
 4/3: Anonymity & Privacy II (Matt)
 * Reading: [Jedusor: MimbleWimble](https://scalingbitcoin.org/papers/mimblewimble.txt)
 * Reading: [Noether: RingCT](https://eprint.iacr.org/2015/1098.pdf)
+
+4/7: **Assignment 3 is due**
 
 4/8: Altcoins and Forks (Max)
 * Reading: 
