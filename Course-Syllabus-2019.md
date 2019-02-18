@@ -24,9 +24,10 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Eyal, Sirer: Selfish Mining paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
 * Reading: [Hanke: ASICBoost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
 
-2/13: Mining and consensus attacks (AJ)
+2/13: Key-Management, Mining and Attacks (AJ)
 * Reading: [Ethereum Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf)
 * Reading: [Introduction to Smart Contracts](https://solidity.readthedocs.io/en/v0.5.3/introduction-to-smart-contracts.html)
+* [Lecture slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Lecture5.pptx)
 * **Assignment 1 is due Friday 2/15 at 11:59pm**
 
 2/18: Ethereum (Matt)
