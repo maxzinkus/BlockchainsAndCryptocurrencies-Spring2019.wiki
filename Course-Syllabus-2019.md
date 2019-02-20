@@ -35,11 +35,11 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 2/20: Ethereum & Smart Contracts (Matt)
 * Reading:
-* **Assignment 2 is out**
 
 2/25: Ethereum & Smart Contracts II (Matt) 
 * Reading: [Poon, Dryja: Lightning Network](https://lightning.network/lightning-network-paper.pdf)
 * Reading: [Poon, Buterin: Plasma](https://plasma.io/plasma.pdf)
+* **Assignment 2 is out**
 
 2/27: Scaling cryptocurrencies (payment channels, state channels) (AJ)
 * Reading: [Ethereum Sharding FAQ](https://github.com/ethereum/wiki/wiki/Sharding-FAQs)
@@ -52,11 +52,10 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 3/6: Beyond proof-of-work (AJ)
 * Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
 * Reading: [Casper the Friendly Finality Gadget](https://github.com/ethereum/research/blob/master/papers/casper-basics/casper_basics.pdf)
-* **Assignment 2 is due**
 
 3/11: Proof of stake (AJ)
-
-* Reading
+* Reading:
+* **Assignment 2 is due**
 
 3/13: **MIDTERM EXAM (in class)**
 
