@@ -23,6 +23,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 2/11/19: Bitcoin transaction format and key management (Max)
 * Reading: [Eyal, Sirer: Selfish Mining paper](https://www.cs.cornell.edu/~ie53/publications/btcProcFC.pdf)
 * Reading: [Hanke: ASICBoost White Paper](https://arxiv.org/pdf/1604.00575.pdf)
+* [Lecture slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/B%26C%20Lecture%2011%20Feb%2019.pdf)
 
 2/13: Key-Management, Mining and Attacks (AJ)
 * Reading: [Ethereum Yellow Paper](https://ethereum.github.io/yellowpaper/paper.pdf)
