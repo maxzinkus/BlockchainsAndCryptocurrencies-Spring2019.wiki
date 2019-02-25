@@ -71,19 +71,19 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * **Project midterm progress report due 3/29, 11:59pm**
 
 4/1: Proof of stake (AJ)
-* Reading:
+* Reading: [Jedusor: MimbleWimble](https://scalingbitcoin.org/papers/mimblewimble.txt)
+* Reading: [Noether: RingCT](https://eprint.iacr.org/2015/1098.pdf)
 * **Assignment 3 is out**
 
-4/3: Analysis of blockchains (AJ)
-* Reading: 
+4/3: Altcoins and Forks (Max)
+* Reading:
 
 4/7: **Assignment 3 is due**
 
-4/8: Guest lecture 
-* Reading: [Jedusor: MimbleWimble](https://scalingbitcoin.org/papers/mimblewimble.txt)
-* Reading: [Noether: RingCT](https://eprint.iacr.org/2015/1098.pdf)
+4/8: Analysis of blockchains (AJ) 
+* Reading:
 
-4/10: Altcoins and Forks (Max)
+4/10: Blockchains applications (AJ)
 * Reading: 
 
 4/15: Blockchains applications (AJ)
