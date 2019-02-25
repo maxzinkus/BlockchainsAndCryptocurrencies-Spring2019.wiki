@@ -32,6 +32,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 2/18: Ethereum (Matt)
 * Reading: [Szabo: Smart Contracts](http://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/smart.contracts.html)
+* Reading: [Merkle Patricia Trees](https://github.com/ethereum/wiki/wiki/Patricia-Tree)
 
 2/20: Ethereum & Smart Contracts (Matt)
 * Reading:
