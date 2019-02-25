@@ -31,7 +31,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * **Assignment 1 is due Friday 2/15 at 11:59pm**
 
 2/18: Ethereum (Matt)
-* Reading:
+* Reading: [Szabo: Smart Contracts](http://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/smart.contracts.html)
 
 2/20: Ethereum & Smart Contracts (Matt)
 * Reading:
