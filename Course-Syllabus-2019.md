@@ -31,63 +31,62 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * [Lecture slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Lecture5.pptx)
 * **Assignment 1 is due Friday 2/15 at 11:59pm**
 
-2/18: Ethereum (Matt)
+2/18: Class Canceled
+
+2/20: Class Canceled due to Snow
+
+2/25: Ethereum (Matt)
 * Reading: [Szabo: Smart Contracts](http://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/smart.contracts.html)
 * Reading: [Merkle Patricia Trees](https://github.com/ethereum/wiki/wiki/Patricia-Tree)
-
-2/20: Ethereum & Smart Contracts (Matt)
 * Reading: [Analysis of the DAO exploit](http://hackingdistributed.com/2016/06/18/analysis-of-the-dao-exploit/)
-
-2/25: Ethereum & Smart Contracts II (Matt) 
-* Reading: [Poon, Dryja: Lightning Network](https://lightning.network/lightning-network-paper.pdf)
-* Reading: [Poon, Buterin: Plasma](https://plasma.io/plasma.pdf)
 * **Assignment 2 is out**
 
-2/27: Scaling cryptocurrencies (payment channels, state channels) (AJ)
-* Reading: [Ethereum Sharding FAQ](https://github.com/ethereum/wiki/wiki/Sharding-FAQs)
-* Reading: [Snowflake to Avalanche](https://ipfs.io/ipfs/QmUy4jh5mGNZvLkjies1RWM4YuvJh5o2FYopNPVYwrRVGV)
+2/27: Ethereum & Smart Contracts (Matt)
+* Reading: [A Fistful of Bitcoins](https://cseweb.ucsd.edu/~smeiklejohn/files/imc13.pdf)
 * **Project groups & Topics due today 11:59pm (one page proposal)**
 
-3/4: Scaling cryptocurrencies (sharding, alternative blockchains) (Matt)
-* Reading:
+3/4: Anonymity & Privacy (Matt)
+* Reading: [Zerocoin paper](http://zerocoin.org/media/pdf/ZerocoinOakland.pdf)
+* Reading: [Maxwell: CoinJoin](https://bitcointalk.org/index.php?topic=279249.0)
 
-3/6: Beyond proof-of-work (AJ)
-* Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
-* Reading: [Casper the Friendly Finality Gadget](https://github.com/ethereum/research/blob/master/papers/casper-basics/casper_basics.pdf)
+3/6: Anonymity & Privacy II (Matt)
+* Reading: [Ethereum Sharding FAQ](https://github.com/ethereum/wiki/wiki/Sharding-FAQs)
+* Reading: [Snowflake to Avalanche](https://ipfs.io/ipfs/QmUy4jh5mGNZvLkjies1RWM4YuvJh5o2FYopNPVYwrRVGV)
 
-3/11: Proof of stake (AJ)
-* Reading:
-* **Assignment 2 is due**
+3/11: Scaling cryptocurrencies (sharding, alternative blockchains) (Matt)
+* Reading: [Poon, Dryja: Lightning Network](https://lightning.network/lightning-network-paper.pdf)
+* Reading: [Poon, Buterin: Plasma](https://plasma.io/plasma.pdf)
+* **Assignment 2 is due today**
 
 3/13: **MIDTERM EXAM (in class)**
 
 **3/18 & 3/20: No class, spring break**
 
-3/25: Analysis of blockchains (AJ)
+3/25: Scaling cryptocurrencies (payment channels, state channels) (AJ)
 * Reading: 
 
-3/27: Guest lecture 
-* Reading: [A Fistful of Bitcoins](https://cseweb.ucsd.edu/~smeiklejohn/files/imc13.pdf)
+3/27: Beyond proof-of-work (AJ)
+* Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
+* Reading: [Casper the Friendly Finality Gadget](https://github.com/ethereum/research/blob/master/papers/casper-basics/casper_basics.pdf)
 * **Project midterm progress report due 3/29, 11:59pm**
 
-4/1: Anonymity & Privacy (Matt)
-* Reading: [Zerocoin paper](http://zerocoin.org/media/pdf/ZerocoinOakland.pdf)
-* Reading: [Maxwell: CoinJoin](https://bitcointalk.org/index.php?topic=279249.0)
+4/1: Proof of stake (AJ)
+* Reading:
 * **Assignment 3 is out**
 
-4/3: Anonymity & Privacy II (Matt)
-* Reading: [Jedusor: MimbleWimble](https://scalingbitcoin.org/papers/mimblewimble.txt)
-* Reading: [Noether: RingCT](https://eprint.iacr.org/2015/1098.pdf)
+4/3: Analysis of blockchains (AJ)
+* Reading: 
 
 4/7: **Assignment 3 is due**
 
-4/8: Altcoins and Forks (Max)
+4/8: Guest lecture 
+* Reading: [Jedusor: MimbleWimble](https://scalingbitcoin.org/papers/mimblewimble.txt)
+* Reading: [Noether: RingCT](https://eprint.iacr.org/2015/1098.pdf)
+
+4/10: Altcoins and Forks (Max)
 * Reading: 
 
-4/10: Blockchains applications (AJ)
-* Reading:
-
-4/15: Blockchain applications (AJ)
+4/15: Blockchains applications (AJ)
 * Reading:
 
 4/17: Blockchain disasters (Matt)
