@@ -35,7 +35,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Merkle Patricia Trees](https://github.com/ethereum/wiki/wiki/Patricia-Tree)
 
 2/20: Ethereum & Smart Contracts (Matt)
-* Reading:
+* Reading: [Analysis of the DAO exploit](http://hackingdistributed.com/2016/06/18/analysis-of-the-dao-exploit/)
 
 2/25: Ethereum & Smart Contracts II (Matt) 
 * Reading: [Poon, Dryja: Lightning Network](https://lightning.network/lightning-network-paper.pdf)
