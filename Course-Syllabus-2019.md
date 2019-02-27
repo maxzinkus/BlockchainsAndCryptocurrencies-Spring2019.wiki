@@ -43,7 +43,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 2/27: Ethereum & Smart Contracts (Matt)
 * Reading: [A Fistful of Bitcoins](https://cseweb.ucsd.edu/~smeiklejohn/files/imc13.pdf)
-* **Project groups & Topics due today 11:59pm (one page proposal)**
+* Reading (optional): [Reverse Engineering CryptoKitties](https://medium.com/@aidobreen/how-does-cryptokitties-co-work-e5071c0abf73)
+* **Project groups & Topics due Friday 3/1 11:59pm (one page proposal)**
 
 3/4: Anonymity & Privacy (Matt)
 * Reading: [Zerocoin paper](http://zerocoin.org/media/pdf/ZerocoinOakland.pdf)
