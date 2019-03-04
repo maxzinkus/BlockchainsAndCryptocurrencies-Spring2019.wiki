@@ -51,6 +51,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Maxwell: CoinJoin](https://bitcointalk.org/index.php?topic=279249.0)
 
 3/6: Anonymity & Privacy II (Matt)
+* Reading: [Transaction tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
 * Reading: [Ethereum Sharding FAQ](https://github.com/ethereum/wiki/wiki/Sharding-FAQs)
 * Reading: [Snowflake to Avalanche](https://ipfs.io/ipfs/QmUy4jh5mGNZvLkjies1RWM4YuvJh5o2FYopNPVYwrRVGV)
 
