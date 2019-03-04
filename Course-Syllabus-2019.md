@@ -39,11 +39,13 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Szabo: Smart Contracts](http://www.fon.hum.uva.nl/rob/Courses/InformationInSpeech/CDROM/Literature/LOTwinterschool2006/szabo.best.vwh.net/smart.contracts.html)
 * Reading: [Merkle Patricia Trees](https://github.com/ethereum/wiki/wiki/Patricia-Tree)
 * Reading: [Analysis of the DAO exploit](http://hackingdistributed.com/2016/06/18/analysis-of-the-dao-exploit/)
+* [Lecture slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Lecture7.pdf)
 * **Assignment 2 is out**
 
 2/27: Ethereum & Smart Contracts (Matt)
 * Reading: [A Fistful of Bitcoins](https://cseweb.ucsd.edu/~smeiklejohn/files/imc13.pdf)
 * Reading (optional): [Reverse Engineering CryptoKitties](https://medium.com/@aidobreen/how-does-cryptokitties-co-work-e5071c0abf73)
+* [Lecture slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Lecture8.pdf)
 * **Project groups & Topics due Friday 3/1 11:59pm (one page proposal)**
 
 3/4: Anonymity & Privacy (Matt)
