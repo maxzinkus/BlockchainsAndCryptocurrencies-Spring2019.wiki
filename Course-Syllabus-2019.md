@@ -49,11 +49,13 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 3/4: Anonymity & Privacy (Matt)
 * Reading: [Zerocoin paper](http://zerocoin.org/media/pdf/ZerocoinOakland.pdf)
 * Reading: [Maxwell: CoinJoin](https://bitcointalk.org/index.php?topic=279249.0)
+* Optional reading: [CoinJoin precursors](https://bitcointalk.org/index.php?topic=150681.0)
 
 3/6: Anonymity & Privacy II (Matt)
 * Reading: [Transaction tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
 * Reading: [Ethereum Sharding FAQ](https://github.com/ethereum/wiki/wiki/Sharding-FAQs)
 * Reading: [Snowflake to Avalanche](https://ipfs.io/ipfs/QmUy4jh5mGNZvLkjies1RWM4YuvJh5o2FYopNPVYwrRVGV)
+* Optional reading: [TumbleBit](https://eprint.iacr.org/2016/575.pdf)
 
 3/11: Scaling cryptocurrencies (sharding, alternative blockchains) (Matt)
 * Reading: [Poon, Dryja: Lightning Network](https://lightning.network/lightning-network-paper.pdf)
