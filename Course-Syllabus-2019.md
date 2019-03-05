@@ -52,6 +52,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Zerocoin paper](http://zerocoin.org/media/pdf/ZerocoinOakland.pdf)
 * Reading: [Maxwell: CoinJoin](https://bitcointalk.org/index.php?topic=279249.0)
 * Optional reading: [CoinJoin precursors](https://bitcointalk.org/index.php?topic=150681.0)
+* [Lecture slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Anonymity1.pdf)
 
 3/6: Anonymity & Privacy II (Matt)
 * Reading: [Transaction tracing in Ransomware Payments](https://arxiv.org/pdf/1804.04080.pdf)
