@@ -60,6 +60,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Snowflake to Avalanche](https://ipfs.io/ipfs/QmUy4jh5mGNZvLkjies1RWM4YuvJh5o2FYopNPVYwrRVGV)
 * Optional reading: [TumbleBit](https://eprint.iacr.org/2016/575.pdf)
 * Optional reading: [Zero knowledge proofs, an illustrated primer (blog post)](https://blog.cryptographyengineering.com/2014/11/27/zero-knowledge-proofs-illustrated-primer/)
+* [Lecture slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Anonymity2.pdf)
 
 3/11: Scaling cryptocurrencies (sharding, alternative blockchains) (Matt)
 * Reading: [Poon, Dryja: Lightning Network](https://lightning.network/lightning-network-paper.pdf)
