@@ -65,6 +65,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 3/11: Scaling cryptocurrencies (sharding, alternative blockchains) (Matt)
 * Reading: [Poon, Dryja: Lightning Network](https://lightning.network/lightning-network-paper.pdf)
 * Reading: [Poon, Buterin: Plasma](https://plasma.io/plasma.pdf)
+* [Slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/AnonymityAndScaling.pdf)
 * **Assignment 2 is due today**
 
 3/13: **MIDTERM EXAM (in class)**
