@@ -73,9 +73,9 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 **3/18 & 3/20: No class, spring break**
 
 3/25: Scaling cryptocurrencies (payment channels, state channels) (AJ)
-* Reading: 
+* Reading: NBFMG Chapter 8
 
-3/27: Beyond proof-of-work (AJ)
+3/27: Alternative Mining Puzzles (AJ)
 * Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
 * Reading: [Casper the Friendly Finality Gadget](https://github.com/ethereum/research/blob/master/papers/casper-basics/casper_basics.pdf)
 * **Project midterm progress report due 3/29, 11:59pm**
