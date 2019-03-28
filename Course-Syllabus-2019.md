@@ -74,10 +74,12 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 3/25: Scaling cryptocurrencies (payment channels, state channels) (AJ)
 * Reading: NBFMG Chapter 8
+* [Slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Scaling-II.pptx)
 
 3/27: Alternative Mining Puzzles (AJ)
 * Reading: [Algorand](https://people.csail.mit.edu/nickolai/papers/gilad-algorand-eprint.pdf)
 * Reading: [Casper the Friendly Finality Gadget](https://github.com/ethereum/research/blob/master/papers/casper-basics/casper_basics.pdf)
+* [Slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/AlternativeMining.pptx)
 * **Project midterm progress report due 3/29, 11:59pm**
 
 4/1: Proof of stake (AJ)
