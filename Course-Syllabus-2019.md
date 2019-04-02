@@ -87,7 +87,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Noether: RingCT](https://eprint.iacr.org/2015/1098.pdf)
 * **Assignment 3 is out**
 
-4/3: Altcoins and Forks (Max)
+4/3: Blockchains applications (AJ)
 * Reading:
 
 4/7: **Assignment 3 is due**
@@ -107,7 +107,8 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 4/24: Presentations
 
+4/29: Presentations
+
 5/1: Presentations
 
-5/3: Presentations
-* **FINAL PROJECT REPORTS DUE 11:59pm**
+5/3: **FINAL PROJECT REPORTS DUE 11:59pm**
