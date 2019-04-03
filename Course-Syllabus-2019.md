@@ -83,8 +83,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * **Project midterm progress report due 3/29, 11:59pm**
 
 4/1: Proof of stake (AJ)
-* Reading: [Jedusor: MimbleWimble](https://scalingbitcoin.org/papers/mimblewimble.txt)
-* Reading: [Noether: RingCT](https://eprint.iacr.org/2015/1098.pdf)
+* [Slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Algorand.pptx)
 * **Assignment 3 is out**
 
 4/3: Blockchains applications (AJ)
@@ -92,13 +91,13 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 4/7: **Assignment 3 is due**
 
-4/8: Analysis of blockchains (AJ) 
+4/8: Blockchains applications (Matt) 
 * Reading:
 
 4/10: Blockchains applications (AJ)
 * Reading: 
 
-4/15: Blockchains applications (AJ)
+4/15: TBD
 * Reading:
 
 4/17: Blockchain disasters (Matt)
