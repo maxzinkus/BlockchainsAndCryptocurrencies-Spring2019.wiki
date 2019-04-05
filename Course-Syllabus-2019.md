@@ -84,10 +84,13 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 4/1: Proof of stake (AJ)
 * [Slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Algorand.pptx)
+* Reading: [Secure Computation with Penalties](https://eprint.iacr.org/2014/129.pdf)
+* Reading: [Fairness from Public Bulletin Boards](https://eprint.iacr.org/2017/1091.pdf)
 * **Assignment 3 is out**
 
 4/3: Blockchains applications (AJ)
-* Reading:
+* [Slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Applications.pptx)
+* Reading: NBFMG Chapter 9 
 
 4/7: **Assignment 3 is due**
 
