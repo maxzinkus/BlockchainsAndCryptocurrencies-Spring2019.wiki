@@ -95,10 +95,10 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 4/7: **Assignment 3 is due**
 
 4/8: Blockchains applications (Matt) 
-* Reading:
+* Reading: [Augur Whitepaper](https://www.augur.net/whitepaper.pdf)
 
 4/10: Blockchains applications (AJ)
-* Reading: 
+* Reading: [Arwen Whitepaper](https://www.arwen.io/whitepaper.pdf)
 
 4/15: TBD
 * Reading:
