@@ -94,17 +94,19 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 4/7: **Assignment 3 is due**
 
-4/8: Blockchains applications (Matt) 
+4/8: Blockchains applications (Matt)
+* [Slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Lecture15.pptx)
 * Reading: [Augur Whitepaper](https://www.augur.net/whitepaper.pdf)
 
 4/10: Blockchains applications (AJ)
+* [Slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/Lecture16.pptx)
 * Reading: [Arwen Whitepaper](https://www.arwen.io/whitepaper.pdf)
 
-4/15: TBD
-* Reading:
+4/15: Blockchain disasters (Matt)
+* Reading: 
 
-4/17: Blockchain disasters (Matt)
-
+4/17: Proofs of Space 
+ 
 4/22: Presentations
 
 4/24: Presentations
