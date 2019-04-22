@@ -103,10 +103,13 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Arwen Whitepaper](https://www.arwen.io/whitepaper.pdf)
 
 4/15: Blockchain disasters (Matt)
-* Reading: 
+* Reading: [Proofs of Space](https://eprint.iacr.org/2013/796.pdf)
+* Reading: [Verifiable Delay Functions](https://eprint.iacr.org/2018/627.pdf)
+* Reading: [Chia](https://www.chia.net/)
 
-4/17: Proofs of Space 
- 
+4/17: Proofs of Space and Chia (Guest Lecture: Krzysztof Pietrzak)
+* [Slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/GuestLecture.pptx)
+
 4/22: Presentations
 
 4/24: Presentations
