@@ -104,7 +104,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 
 4/15: Blockchain disasters (Matt)
 * Reading: [Proofs of Space](https://eprint.iacr.org/2013/796.pdf)
-* Reading: [Verifiable Delay Functions](https://eprint.iacr.org/2018/627.pdf)
+* Reading: [Verifiable Delay Functions](https://crypto.stanford.edu/~dabo/pubs/papers/VDFsurvey.pdf)
 * Reading: [Chia](https://www.chia.net/)
 
 4/17: Proofs of Space and Chia (Guest Lecture: Krzysztof Pietrzak)
