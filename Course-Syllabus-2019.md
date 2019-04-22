@@ -108,7 +108,7 @@ Dates and topics are subject to change. Reading is assigned on the day specified
 * Reading: [Chia](https://www.chia.net/)
 
 4/17: Proofs of Space and Chia (Guest Lecture: Krzysztof Pietrzak)
-* [Slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/GuestLecture.pptx)
+* [Slides](https://github.com/maxzinkus/BlockchainsAndCryptocurrencies-Spring2019/blob/master/slides/GuestLecture.pdf)
 
 4/22: Presentations
 
